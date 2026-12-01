@@ -41,7 +41,9 @@ and t1.maaned in (3,6,9,12)
 and t1.aar >= '2018'and t1.aar <= TO_CHAR(SYSDATE, 'YYYY')
 and t2.gyldig_flagg = 1 -- gir ingen forskjell i sum av ks mottakere for årene 2013-2025
 and t2.dim_nivaa != 1 -- Fjerner poststednivå (gammelt)
+and t2.fylke_nr not in ('13', '21', '22', '23', '97')
 and t3.gyldig_flagg = 1
 and t3.dim_nivaa = 1  
 and t4.gyldig_flagg = 1
+
 
