@@ -1,0 +1,15 @@
+version: 1
+connection:
+  host: dmv03-scan.adeo.no
+  port: 1521
+  service: dwh_ha
+  schema: dvh_fam_ks
+  user: R164210[dvh_fam_ks]
+  password: terminal://
+
+# Hvor i repositoriet aggregatkonfigurasjonen finnes
+filsok:
+  - aggregater/**
+# Hvilke aggregater som skal kjøres. Navnene må samsvare med YAML-filene i `mapper`.
+aggregater:
+  - ost_fa_kontantstotte_kvartal_alder
