@@ -27,6 +27,7 @@ models:
     columns:
       - name: fk_dim_tid
       - name: aar
+      - name: kvartal
       - name: aar_kvartal_besk_kort
       - name: aar_kvartal_besk
       - name: aar_halvaar_besk_kort

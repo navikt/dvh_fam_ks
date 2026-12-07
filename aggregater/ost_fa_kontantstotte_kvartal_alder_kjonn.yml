@@ -124,7 +124,7 @@ definisjon:
   variabler:
     # Angir datakolonnen for variablen i kildespørringen.
     # CS STUB
-    - kolonne: ti_aar_gruppe_besk
+    - kolonne: alder_gruppe_familie
 
       # Norsk visningsnavn. Valgfritt: Overstyrer #NAVN fra referansetabellen.
       # CR
@@ -152,7 +152,7 @@ definisjon:
   inkrementell-strategi: overskriv_eksisterende_perioder
 
   # Angir R-formelen som beskriver sammenhenger brukt ved prikking.
-  formula: "~ aar_kvartal_besk_kort : (ti_aar_gruppe_besk * kjonn_flertall_besk)"
+  formula: "~ aar_kvartal_besk_kort : (alder_gruppe_familie * kjonn_flertall_besk)"
   # Angir om dataene skal prikkes.
   prikking: true
   # Angir om dataene er særskilt (påvirker småtallsgrense).

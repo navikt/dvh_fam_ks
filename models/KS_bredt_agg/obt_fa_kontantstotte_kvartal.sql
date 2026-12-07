@@ -18,6 +18,7 @@
     on t1.fk_dim_tid = t2.PK_DIM_TID
     where t2.maaned in (3,6,9,12)
     group by fk_dim_tid
+    
     ,FK_DIM_GEOGRAFI_BOSTED
     ,FK_DIM_ALDER
     ,FK_DIM_KJONN

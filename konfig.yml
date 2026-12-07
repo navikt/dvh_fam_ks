@@ -12,4 +12,4 @@ filsok:
   - aggregater/**
 # Hvilke aggregater som skal kjøres. Navnene må samsvare med YAML-filene i `mapper`.
 aggregater:
-  - ost_fa_kontantstotte_kvartal_alder
+  - ost_fa_kontantstotte_kvartal_alder_kjonn
