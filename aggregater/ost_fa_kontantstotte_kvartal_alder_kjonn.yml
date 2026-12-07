@@ -11,9 +11,9 @@ definisjon:
 
   # Aggregatnavn (norsk)
   # PX: TITLE (norsk), brukt som tabellens tittel i menyen.
-  navn: Eksempel Mottakere av kontantstøtte per kvartal fordelt etter alder og kjønn.
+  navn: Mottakere av kontantstøtte per kvartal fordelt etter alder og kjønn.
   # Valgfritt: engelsk.
-  navn-en: Example Receivers of Cash-for-Care Benefit per quarter and divided by age and sex.
+  navn-en: Receivers of Cash-for-Care Benefit per quarter and divided by age and sex.
   # Aggregatets innhold (norsk).
   # PX: CONTENTS (norsk), første del av overskriften når tabellen åpnes.
   innhold: Mottakere av kontantstøtte.
