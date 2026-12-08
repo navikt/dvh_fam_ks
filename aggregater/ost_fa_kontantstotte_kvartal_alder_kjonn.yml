@@ -7,7 +7,7 @@ definisjon:
   # PX: MATRIX
   id: '04321'
   # Angir kildetabellen (OBT-tabell). Brukes for å hente kolonnekommentarer. De kan overstyres i denne filen.
-  referanse-tabell: obt_fa_kontantstotte_kvartal
+  referanse-tabell: obt_fa_kontantstotte_kvartal_prepub
 
   # Aggregatnavn (norsk)
   # PX: TITLE (norsk), brukt som tabellens tittel i menyen.
