@@ -4,7 +4,7 @@ connection:
   port: 1521
   service: dwh_ha
   schema: dvh_fam_ks
-  user: ***navid***[dvh_fam_ks]
+  user: nav_ident[dvh_fam_ks]
   password: terminal://
 
 # Hvor i repositoriet aggregatkonfigurasjonen finnes
@@ -13,3 +13,4 @@ filsok:
 # Hvilke aggregater som skal kjøres. Navnene må samsvare med YAML-filene i `mapper`.
 aggregater:
   - ost_fa_kontantstotte_kvartal_alder_kjonn
+  - ost_fa_kontantstotte_kvartal_fylke 
