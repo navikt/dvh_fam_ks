@@ -133,9 +133,9 @@ definisjon:
       navn-en: Age group
       # Norsk beskrivelse. Valgfritt: Overstyrer #INNHOLD fra referansetabellen.
       # Valgfritt: Overstyrer #INNHOLD fra referansetabellen.
-      innhold: Alder i 10-års grupper.
+      innhold: Alder i grupper.
       # Valgfritt: engelsk. Overstyrer #INNHOLD_EN fra referansetabellen.
-      innhold-en: Age in 10-year groups.
+      innhold-en: Age in groups.
 
       # Valgfritt. Visningsinnstillinger for variablen.
       statistikkbank:
