@@ -30,7 +30,7 @@ select
     ,t4.alder_gruppe7_besk
     ,cast (case when t4.alder < 25 and t4.alder <> -1 then '24 år og yngre'
     when t4.alder > 44 then '45 år og eldre'
-    else t4.alder_gruppe1_besk end VARCHAR2(100 CHAR)) as alder_gruppe_familie
+    else t4.alder_gruppe1_besk end AS VARCHAR2(100 CHAR)) as alder_gruppe_familie
 from {{ source ('kode_verk', 'dim_tid') }} t1
 JOIN {{ source ('kode_verk', 'dim_geografi') }} t2 
 on t1.siste_dato_i_perioden between t2.funk_gyldig_fra_dato and t2.funk_gyldig_til_dato
@@ -39,11 +39,11 @@ CROSS JOIN {{ source ('kode_verk', 'dim_alder') }} t4
 where t1.gyldig_flagg = 1
 and t1.dim_nivaa = 3
 and t1.maaned in (3,6,9,12)
-and t1.aar >= '2018'and t1.aar <= TO_CHAR(SYSDATE, 'YYYY')
+and t1.aar >= '2013' and t1.aar <= TO_CHAR(SYSDATE, 'YYYY')
 and t2.gyldig_flagg = 1 -- gir ingen forskjell i sum av ks mottakere for årene 2013-2025
 and t2.dim_nivaa != 1 -- Fjerner poststednivå (gammelt)
 and t2.fylke_nr not in ('13', '21', '22', '23', '97')
-and t2.navarende_fylke_nr not in ('30','54','38')
+and t2.navarende_fylke_nr not in ('30','54','38','98','99')
 and t3.gyldig_flagg = 1
 and t3.dim_nivaa = 1  
 and t4.gyldig_flagg = 1
