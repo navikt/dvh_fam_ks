@@ -4,7 +4,7 @@ connection:
   port: 1521
   service: dwh_ha
   schema: dvh_fam_ks
-  user: nav_ident[dvh_fam_ks]
+  user: [dvh_fam_ks]
   password: terminal://
 
 # Hvor i repositoriet aggregatkonfigurasjonen finnes
